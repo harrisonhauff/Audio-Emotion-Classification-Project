@@ -1,1 +1,1 @@
-tbd
+Machine Learning Pipeline that ingests audio data, preprocesses it for classification models, with the goal of discerning emotion given audio. Hopefully useful in voice recognition contexts, or other vocal classification contexts.
