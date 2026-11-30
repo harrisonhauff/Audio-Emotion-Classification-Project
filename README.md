@@ -1,6 +1,6 @@
-Machine Learning Pipeline that ingests audio data, preprocesses it for classification models, with the goal of discerning emotion given audio. Hopefully useful in voice recognition contexts, or other vocal classification contexts.
+# Brief
 
-
+The Goal of this project was to develop and deploy a full machine learning pipeline that ingests data, trains and saves a model, serves predictions for new audio via API, verifies the workflow with tests, and packages the application and its dependancies in a container. I wanted to tackle something foreign to my studies by taking on an audio related problem, being recognising emotion in speech. With speech activated technologies becoming more and more popular, determining how products should respond not only by the content of the requests but also by the emotion they are expressed in would allow for improved applications of these devices.
 
 # Ingestion.py
 
