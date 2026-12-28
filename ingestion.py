@@ -6,15 +6,6 @@ from pydub import AudioSegment
 import uuid
 
 
-angry = {}
-disgusted = {}
-fearful = {}
-happy = {}
-neutral = {}
-sad = {}
-surprised = {}
-
-
 def is_wav(self, audio_path):
     try:
         with wave.open(audio_path, 'rb') as wf:
@@ -34,7 +25,7 @@ def convert_to_wav(audio_path: str, output_path: str = '.'):
 
     return str(output_path)
 
-def load_training(self):
+def load_training():
     audio_root = Path(__file__).resolve().parent / "Emotions"
 
     spectograms = []
