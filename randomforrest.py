@@ -32,3 +32,6 @@ def metrics(label_test, label_pred):
     confusion = confusion_matrix(label_test, label_pred)
 
     return test_accuruacy, classification, confusion
+
+
+# more tbd
