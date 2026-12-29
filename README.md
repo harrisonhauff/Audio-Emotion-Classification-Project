@@ -10,4 +10,4 @@ So far, Managing Data ingestion, I have focused on loading the training data sou
 
 # randomforrest.py
 
-
+The first model I considered for this problem was the random forrest classifier. Having worked with it before in other projects, as well as training models before, the general practice of training was familiar. I also wanted to explore what model parameters would be ideal for this problem, as an audio related problem like this one is new to me. Utilising GridSearchCV, I was able to use a dictionary of plausible param values for multiple parameters. Getting the modular codebase to work effectively between ingestion and model training was a challenge, although mainly related to the unfamiliarity with the design principal.
